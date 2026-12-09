@@ -13,7 +13,6 @@ The algorithm groups consecutive dates into continuous islands and then combines
 | Periodic ranges | 6 |
 
 - **Row count reduction:** 98.87%
-- **Compression ratio by row count:** 88.7:1
 
 ## Getting Started
 
