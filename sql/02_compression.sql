@@ -1,3 +1,8 @@
+-- Two-level compression of recurring events.
+-- Source: dbo.t_tv_schedule
+-- Input: 532 records
+-- Expected output: 6 periodic ranges
+
 with cte_1_source_data as (
     select distinct
         channel_id,
