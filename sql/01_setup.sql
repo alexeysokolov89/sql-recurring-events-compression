@@ -1,6 +1,6 @@
 -- Source: data/tv_schedule.xlsx (532 records).
 -- Run in a database where dbo.t_tv_schedule does not already exist.
-
+ 
 create table dbo.t_tv_schedule (
     channel_id      bigint,
     channel_name    nvarchar(100),
