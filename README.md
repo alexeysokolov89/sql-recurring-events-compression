@@ -12,7 +12,9 @@ The algorithm groups consecutive dates into continuous islands and then combines
 | Date islands | 186 |
 | Periodic ranges | 6 |
 
-- **Row count reduction:** 98.87%
+## Compression Efficiency
+
+The efficiency of the algorithm increases with the homogeneity and temporal regularity of the source data. The more consistent the event attributes, durations, and recurrence intervals, the fewer records are required to represent the original dataset.
 
 ## Getting Started
 
