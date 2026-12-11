@@ -27,4 +27,5 @@ Run the SQL scripts sequentially in a test database.
 ## LinkedIn Article
 
 - Part 1 — Compression of recurring events.
+  https://www.linkedin.com/pulse/beyond-gaps-islands-compressing-recurring-events-sql-alexey-sokolov-6qhdf/
 - Part 2 — Reconstruction of the original dataset (coming soon).
